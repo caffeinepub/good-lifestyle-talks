@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm earth palette with terracotta primary and sage accents */
+    --background: 0.98 0.01 60;
+    --foreground: 0.28 0.02 30;
+    --card: 0.99 0.005 60;
+    --card-foreground: 0.28 0.02 30;
+    --popover: 0.99 0.005 60;
+    --popover-foreground: 0.28 0.02 30;
+    --primary: 0.58 0.12 35;
+    --primary-foreground: 0.98 0.01 60;
+    --secondary: 0.88 0.02 50;
+    --secondary-foreground: 0.28 0.02 30;
+    --muted: 0.92 0.015 50;
+    --muted-foreground: 0.48 0.02 30;
+    --accent: 0.72 0.08 140;
+    --accent-foreground: 0.28 0.02 30;
+    --destructive: 0.55 0.18 25;
+    --destructive-foreground: 0.98 0.01 60;
+    --success: 0.65 0.10 145;
+    --success-foreground: 0.98 0.01 60;
+    --warning: 0.75 0.14 75;
+    --warning-foreground: 0.28 0.02 30;
+    --border: 0.88 0.02 50;
+    --input: 0.88 0.02 50;
+    --ring: 0.58 0.12 35;
+    --radius: 8px;
+    --chart-1: 0.58 0.12 35;
+    --chart-2: 0.72 0.08 140;
+    --chart-3: 0.75 0.14 75;
+    --chart-4: 0.55 0.18 25;
+    --chart-5: 0.65 0.10 145;
+  }
+
+  .dark {
+    /* Intentionally designed dark mode with warm undertones */
+    --background: 0.18 0.02 30;
+    --foreground: 0.95 0.01 60;
+    --card: 0.22 0.02 30;
+    --card-foreground: 0.95 0.01 60;
+    --popover: 0.22 0.02 30;
+    --popover-foreground: 0.95 0.01 60;
+    --primary: 0.68 0.12 35;
+    --primary-foreground: 0.98 0.01 60;
+    --secondary: 0.28 0.02 30;
+    --secondary-foreground: 0.95 0.01 60;
+    --muted: 0.28 0.02 30;
+    --muted-foreground: 0.68 0.02 60;
+    --accent: 0.62 0.08 140;
+    --accent-foreground: 0.95 0.01 60;
+    --destructive: 0.55 0.20 25;
+    --destructive-foreground: 0.95 0.01 60;
+    --success: 0.62 0.10 145;
+    --success-foreground: 0.95 0.01 60;
+    --warning: 0.75 0.14 75;
+    --warning-foreground: 0.18 0.02 30;
+    --border: 0.32 0.02 30;
+    --input: 0.32 0.02 30;
+    --ring: 0.68 0.12 35;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+  }
+}
